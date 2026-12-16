@@ -1,0 +1,6 @@
+{
+  "name": "ResumeCheck AI",
+  "description": "AI-Powered Resume Analyzer & ATS Checker for college students and freshers to analyze resumes against job descriptions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

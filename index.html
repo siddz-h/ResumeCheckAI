@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ResumeCheck AI – AI-Powered Resume Analyzer &amp; ATS Checker</title>
+  <meta name="description" content="AI-Powered Resume Analyzer &amp; ATS Checker for college students and freshers to analyze resumes against job descriptions." />
+  <meta property="og:title" content="ResumeCheck AI" />
+  <meta property="og:description" content="AI-Powered Resume Analyzer &amp; ATS Checker for college students and freshers to analyze resumes against job descriptions." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- PDF.js for client-side PDF rendering and text extraction -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-row">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Stylized Resume Sheet -->
+            <path d="M7 5.5C7 4.11929 8.11929 3 9.5 3H17.5L23 8.5V24.5C23 25.8807 21.8807 27 20.5 27H9.5C8.11929 27 7 25.8807 7 24.5V5.5Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <!-- Folded Corner -->
+            <path d="M17 3V7.5C17 8.32843 17.6716 9 18.5 9H23" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Resume Lines -->
+            <path d="M10.5 13H17.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M10.5 17H15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <!-- AI Sparkle (Top Left) -->
+            <path d="M5.5 7L6.35 9.15L8.5 10L6.35 10.85L5.5 13L4.65 10.85L2.5 10L4.65 9.15L5.5 7Z" fill="currentColor"/>
+            <!-- Verified ATS Check Badge (Bottom Right) -->
+            <circle cx="22.5" cy="22.5" r="6.5" fill="currentColor"/>
+            <path d="M19.8 22.6L21.7 24.5L25.4 20.7" stroke="var(--brand-badge-check, #d9480f)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <h1>ResumeCheck AI</h1>
+          <p class="subtitle">AI-Powered Resume Analyzer &amp; ATS Checker for Students &amp; Freshers</p>
+        </div>
+      </div>
+      <button type="button" id="colorCycleBtn" class="color-cycle-btn" title="Click to change website color theme">
+        <span class="color-dot" id="colorDot" aria-hidden="true"></span>
+        <span>Theme: <strong id="colorNameLabel">Sunset Orange</strong></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Global error / alert banner -->
+    <div id="statusMessage" class="status-box hidden" role="alert"></div>
+
+    <!-- Step 1: Choose Resume (Sample Library or Custom Upload) -->
+    <section class="card" id="resumeSection">
+      <div class="step-heading">
+        <span class="step-num">1</span>
+        <h2>Freshers Sample Resume or Upload Your Own (PDF)</h2>
+      </div>
+
+      <div class="source-tabs">
+        <button type="button" id="tabSampleBtn" class="tab-btn active">Freshers Sample Resume (5)</button>
+        <button type="button" id="tabUploadBtn" class="tab-btn">Upload Your Own Resume</button>
+        <button type="button" id="tabFormBtn" class="tab-btn">Enter Resume Details (Form)</button>
+      </div>
+
+      <!-- Sample Resume Library -->
+      <div id="samplePanel">
+        <p class="help-text">Choose any of the 5 practical freshers sample resumes below to preview and test against a job description:</p>
+        <div id="sampleResumeList" class="sample-list"></div>
+      </div>
+
+      <!-- Custom PDF Upload -->
+      <div id="uploadPanel" class="hidden">
+        <p class="help-text">Upload your own resume in PDF format (Max size: 5 MB, text-based PDF only).</p>
+        <div class="upload-controls">
+          <div class="upload-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="17 8 12 3 7 8"/>
+              <line x1="12" y1="3" x2="12" y2="15"/>
+            </svg>
+          </div>
+          <input type="file" id="resumeFileInput" accept=".pdf,application/pdf" />
+          <button type="button" id="removeFileBtn" class="secondary-btn hidden">Remove Uploaded File</button>
+        </div>
+        <p id="uploadedFileInfo" class="file-info hidden"></p>
+      </div>
+
+      <!-- Structured Resume Details Form -->
+      <div id="formPanel" class="hidden">
+        <p class="help-text">Enter your resume details below. The app automatically formats them into a standard ATS resume template for analysis:</p>
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="formFullName"><strong>Full Name *</strong></label>
+            <input type="text" id="formFullName" placeholder="e.g., S Patil" />
+          </div>
+          <div class="form-field">
+            <label for="formEducation"><strong>Education / Degree *</strong></label>
+            <input type="text" id="formEducation" placeholder="e.g., BCA Final Year - Pune University (CGPA: 8.4)" />
+          </div>
+          <div class="form-field form-field-full">
+            <label for="formSkills"><strong>Technical Skills *</strong> (comma-separated)</label>
+            <input type="text" id="formSkills" placeholder="e.g., HTML5, CSS3, JavaScript, Python, SQL, Git" />
+          </div>
+          <div class="form-field form-field-full">
+            <label for="formProjects"><strong>Projects *</strong></label>
+            <textarea id="formProjects" rows="3" placeholder="e.g., 1. CampusConnect Event Portal (HTML, CSS, JS, Node.js)&#10;2. Student Result Dashboard (SQL, Excel)"></textarea>
+          </div>
+          <div class="form-field">
+            <label for="formExperience"><strong>Internship / Experience</strong> (optional)</label>
+            <textarea id="formExperience" rows="2" placeholder="e.g., Web Development Intern at PixelCraft (3 months)"></textarea>
+          </div>
+          <div class="form-field">
+            <label for="formCertifications"><strong>Certifications</strong> (optional)</label>
+            <textarea id="formCertifications" rows="2" placeholder="e.g., Responsive Web Design - freeCodeCamp"></textarea>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="button" id="fillSampleFormBtn" class="secondary-btn">Fill Sample Details</button>
+          <button type="button" id="clearFormBtn" class="secondary-btn">Clear Form</button>
+        </div>
+      </div>
+
+      <!-- Active Resume Indicator + Preview Toggle -->
+      <div class="active-resume-bar">
+        <div class="active-label-group">
+          <strong>Selected Resume:</strong>
+          <span id="selectedResumeLabel">None selected</span>
+        </div>
+        <button type="button" id="togglePreviewBtn" class="secondary-btn" disabled>Show / Hide Preview</button>
+      </div>
+
+      <!-- PDF.js Visual Preview Container -->
+      <div id="pdfPreviewWrapper" class="preview-wrapper hidden">
+        <div class="preview-header">
+          <span>PDF Preview (Rendered via PDF.js)</span>
+          <span id="previewPageInfo"></span>
+        </div>
+        <div id="pdfPreviewContainer" class="preview-canvas-list"></div>
+      </div>
+
+      <!-- Form Template Text Preview Container -->
+      <div id="templatePreviewWrapper" class="preview-wrapper hidden">
+        <div class="preview-header">
+          <span>Generated ATS Resume Template Preview</span>
+          <span>Structured Input</span>
+        </div>
+        <pre id="templatePreviewText" class="template-preview-body"></pre>
+      </div>
+    </section>
+
+    <!-- Step 2: Select or Paste Job Description -->
+    <section class="card" id="jdSection">
+      <div class="step-heading">
+        <span class="step-num">2</span>
+        <h2>Select or Paste Target Job Description</h2>
+      </div>
+      <p class="help-text">Choose a preset job role from the list or paste/edit your own custom job description:</p>
+
+      <div class="active-resume-bar jd-select-bar" id="jdSelectBar">
+        <div class="jd-role-summary">
+          <strong>Selected Job Role:</strong>
+          <span id="selectedJobLabel" class="jd-role-value">None selected</span>
+        </div>
+        <button type="button" id="openJobModalBtn" class="primary-btn">Select Job Description</button>
+      </div>
+
+      <div class="jd-editor-box" id="jdEditorBox">
+        <div class="jd-editor-toolbar">
+          <label for="jobDescriptionInput" class="jd-editor-title">Job Description Text</label>
+          <button type="button" id="clearJdBtn" class="secondary-btn jd-clear-btn" disabled>Clear</button>
+        </div>
+        <textarea
+          id="jobDescriptionInput"
+          class="jd-textarea"
+          rows="5"
+          placeholder="Click 'Select Job Description' above to pick a role, or paste the target job description here..."
+        ></textarea>
+      </div>
+
+      <div class="action-row">
+        <button type="button" id="analyzeBtn" class="primary-btn analyze-cta">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/>
+            <path d="m21 21-4.3-4.3"/>
+          </svg>
+          <span>Analyse Resume</span>
+        </button>
+        <span id="loadingIndicator" class="loading-text hidden">Analyzing resume... Please wait.</span>
+      </div>
+    </section>
+
+    <!-- Popup Modal for Job Description Selection -->
+    <div id="jobPresetModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="jobModalTitle">
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <h3 id="jobModalTitle">Select Target Job Description</h3>
+          <button type="button" id="closeJobModalBtn" class="secondary-btn" aria-label="Close popup">Close</button>
+        </div>
+        <div class="modal-body">
+          <div class="modal-search-wrap">
+            <input type="text" id="jobPresetSearch" class="modal-search-input" placeholder="Search job roles (e.g., AI, Cloud, Java, Frontend, Data)..." />
+          </div>
+          <div id="jobPresetList" class="jd-preset-list"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 3: Analysis Results -->
+    <section class="card hidden" id="resultsSection">
+      <div class="results-header">
+        <div class="step-heading step-heading-inline">
+          <span class="step-num">3</span>
+          <h2>Analysis Results</h2>
+        </div>
+        <div class="results-actions">
+          <button type="button" id="downloadReportBtn" class="primary-btn">Download Analysis Report (PDF)</button>
+          <button type="button" id="resetAnalysisBtn" class="secondary-btn">Analyse Another Resume</button>
+        </div>
+      </div>
+
+      <!-- ATS Score Summary -->
+      <div class="score-box">
+        <div id="scoreNumberBox" class="score-number">
+          <div class="score-fraction"><span id="atsScoreValue">0</span><span class="score-denom"> / 100</span></div>
+          <div id="scoreRatingLabel" class="score-rating-text">Estimated</div>
+        </div>
+        <div class="score-details">
+          <h3>Estimated ATS Compatibility Score</h3>
+          <p class="rubric-note">
+            Scoring Rubric: Skills Match (40 pts) + Experience &amp; Projects Relevance (25 pts) +
+            Education Relevance (15 pts) + Keyword Relevance (20 pts).
+          </p>
+          <p class="disclaimer-note">
+            Disclaimer: This is an estimated compatibility score for educational guidance, not an actual score from a company's proprietary ATS software.
+          </p>
+        </div>
+      </div>
+
+      <!-- 4-Part Template Rubric Breakdown -->
+      <div class="breakdown-grid">
+        <div class="breakdown-card breakdown-skills">
+          <div class="breakdown-label">Skills Match</div>
+          <div class="breakdown-val"><span id="skillsScoreValue">0</span> / 40</div>
+          <div class="breakdown-bar"><div class="breakdown-bar-fill" id="skillsBarFill"></div></div>
+        </div>
+        <div class="breakdown-card breakdown-exp">
+          <div class="breakdown-label">Projects &amp; Experience</div>
+          <div class="breakdown-val"><span id="experienceScoreValue">0</span> / 25</div>
+          <div class="breakdown-bar"><div class="breakdown-bar-fill" id="experienceBarFill"></div></div>
+        </div>
+        <div class="breakdown-card breakdown-edu">
+          <div class="breakdown-label">Education Relevance</div>
+          <div class="breakdown-val"><span id="educationScoreValue">0</span> / 15</div>
+          <div class="breakdown-bar"><div class="breakdown-bar-fill" id="educationBarFill"></div></div>
+        </div>
+        <div class="breakdown-card breakdown-kw">
+          <div class="breakdown-label">Keyword Match</div>
+          <div class="breakdown-val"><span id="keywordsScoreValue">0</span> / 20</div>
+          <div class="breakdown-bar"><div class="breakdown-bar-fill" id="keywordsBarFill"></div></div>
+        </div>
+      </div>
+
+      <div class="result-block result-block-summary">
+        <h3>Analysis Summary</h3>
+        <p id="summaryText"></p>
+      </div>
+
+      <div class="two-col-grid">
+        <div class="result-block result-block-match">
+          <h3>Matching Skills</h3>
+          <ul id="matchingSkillsList"></ul>
+        </div>
+        <div class="result-block result-block-missing">
+          <h3>Missing Relevant Skills</h3>
+          <ul id="missingSkillsList"></ul>
+        </div>
+      </div>
+
+      <div class="two-col-grid">
+        <div class="result-block result-block-strength">
+          <h3>Resume Strengths</h3>
+          <ul id="strengthsList"></ul>
+        </div>
+        <div class="result-block result-block-weakness">
+          <h3>Resume Weaknesses</h3>
+          <ul id="weaknessesList"></ul>
+        </div>
+      </div>
+
+      <div class="result-block result-block-suggest">
+        <h3>Practical Improvement Suggestions</h3>
+        <ul id="suggestionsList"></ul>
+      </div>
+
+      <p id="aiStatusFooter" class="ai-status-footer hidden" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>ResumeCheck AI – BCA Final Year Project. Resumes are processed temporarily in memory and never stored.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

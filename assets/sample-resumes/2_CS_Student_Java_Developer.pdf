@@ -1,0 +1,71 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3306 >>
+stream
+BT /F2 16 Tf 1 0 0 1 48 792 Tm (V MALI) Tj ET
+BT /F2 11 Tf 1 0 0 1 48 767 Tm (Fresher Java Developer | B.Sc. Computer Science) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 48 747 Tm (Email: v.mali.cs@example.com | Phone: +91 98452 77109 | Location: Bengaluru, Karnataka) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 48 733 Tm (GitHub: github.com/vmali-java | LinkedIn: linkedin.com/in/vmali-cs) Tj ET
+0.75 w 0.65 0.65 0.65 RG 48 723 m 547 723 l S 0 0 0 RG
+BT /F2 11 Tf 1 0 0 1 48 705 Tm (CAREER OBJECTIVE) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 687 Tm (Final-year B.Sc. Computer Science student with solid knowledge of Core Java, Object-Oriented) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 672 Tm (Programming, Data Structures, and SQL. Looking for a Junior Java Developer or Software) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 657 Tm (Engineer Trainee opportunity to contribute to reliable backend services.) Tj ET
+0.75 w 0.65 0.65 0.65 RG 48 646 m 547 646 l S 0 0 0 RG
+BT /F2 11 Tf 1 0 0 1 48 628 Tm (EDUCATIONAL QUALIFICATIONS) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 610 Tm (- B.Sc. in Computer Science - Bengaluru City University \(2023 - 2026\) | CGPA: 8.8 / 10) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 595 Tm (- 12th Standard \(PCM with Computer Science\) - National Public School \(2023\) | 89%) Tj ET
+0.75 w 0.65 0.65 0.65 RG 48 584 m 547 584 l S 0 0 0 RG
+BT /F2 11 Tf 1 0 0 1 48 566 Tm (TECHNICAL SKILLS) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 548 Tm (- Languages: Core Java \(Java 17\), SQL, Basic HTML/CSS) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 533 Tm (- Java Ecosystem: OOP, Collections Framework, Exception Handling, JDBC, Servlets, Spring) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 518 Tm (Boot \(Basics\), Maven) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 503 Tm (- Databases & Tools: MySQL, PostgreSQL, IntelliJ IDEA, Eclipse, Git, Postman, JUnit \(Basics\)) Tj ET
+0.75 w 0.65 0.65 0.65 RG 48 492 m 547 492 l S 0 0 0 RG
+BT /F2 11 Tf 1 0 0 1 48 474 Tm (PROJECTS) Tj ET
+BT /F2 10 Tf 1 0 0 1 48 456 Tm (1. Library Management System \(Java, JDBC, MySQL, Swing\)) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 441 Tm (Designed a desktop application supporting book inventory CRUD operations, student) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 426 Tm (issue/return tracking, and automated late-fee calculation using normalized MySQL tables.) Tj ET
+BT /F2 10 Tf 1 0 0 1 48 408 Tm (2. Student Attendance & Grade REST API \(Java, Spring Boot, MySQL\)) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 393 Tm (Implemented RESTful endpoints for managing student records, attendance logs, and semester) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 378 Tm (GPA summaries with input validation.) Tj ET
+0.75 w 0.65 0.65 0.65 RG 48 367 m 547 367 l S 0 0 0 RG
+BT /F2 11 Tf 1 0 0 1 48 349 Tm (INTERNSHIP / TRAINING) Tj ET
+BT /F2 10 Tf 1 0 0 1 48 331 Tm (Java Backend Trainee - CodeBridge Academy & Labs \(Jan 2026 - Mar 2026\)) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 316 Tm (- Completed 120 hours of hands-on backend development using Java, JDBC, and Spring Boot.) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 301 Tm (- Practiced writing SQL joins, stored queries, and unit test cases with JUnit.) Tj ET
+0.75 w 0.65 0.65 0.65 RG 48 290 m 547 290 l S 0 0 0 RG
+BT /F2 11 Tf 1 0 0 1 48 272 Tm (CERTIFICATIONS) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 254 Tm (- Java \(Basic\) & Problem Solving Certificate - HackerRank \(2025\)) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 239 Tm (- Relational Databases and SQL Fundamentals - Coursera \(2025\)) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000212 00000 n 
+0000000314 00000 n 
+0000000450 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3808
+%%EOF

@@ -1,0 +1,74 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3452 >>
+stream
+BT /F2 16 Tf 1 0 0 1 48 792 Tm (P KULKARNI) Tj ET
+BT /F2 11 Tf 1 0 0 1 48 767 Tm (Fresher Data Analyst | BCA Final Year) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 48 747 Tm (Email: p.kulkarni.data@example.com | Phone: +91 98904 61238 | Location: Hyderabad, Telangana) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 48 733 Tm (GitHub: github.com/pkulkarni-data | LinkedIn: linkedin.com/in/pkulkarni-da) Tj ET
+0.75 w 0.65 0.65 0.65 RG 48 723 m 547 723 l S 0 0 0 RG
+BT /F2 11 Tf 1 0 0 1 48 705 Tm (CAREER OBJECTIVE) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 687 Tm (Analytical BCA fresher skilled in Microsoft Excel, SQL, Python \(Pandas & Matplotlib\), and) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 672 Tm (Power BI. Eager to start my career as a Junior Data Analyst to clean datasets, uncover) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 657 Tm (business trends, and build actionable dashboards.) Tj ET
+0.75 w 0.65 0.65 0.65 RG 48 646 m 547 646 l S 0 0 0 RG
+BT /F2 11 Tf 1 0 0 1 48 628 Tm (EDUCATIONAL QUALIFICATIONS) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 610 Tm (- Bachelor of Computer Applications \(BCA\) - Osmania University \(2023 - 2026\) | CGPA: 8.6 /) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 595 Tm (10) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 580 Tm (- 12th Standard \(Mathematics & Statistics\) - Narayana Junior College \(2023\) | 90%) Tj ET
+0.75 w 0.65 0.65 0.65 RG 48 569 m 547 569 l S 0 0 0 RG
+BT /F2 11 Tf 1 0 0 1 48 551 Tm (TECHNICAL SKILLS) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 533 Tm (- Data & Spreadsheets: Microsoft Excel \(Pivot Tables, VLOOKUP, XLOOKUP, Power Query\), Google) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 518 Tm (Sheets) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 503 Tm (- Databases & Programming: SQL \(Joins, Aggregations, Subqueries, CTEs\), Python \(Pandas,) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 488 Tm (NumPy, Matplotlib\)) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 473 Tm (- BI & Visualization: Microsoft Power BI \(DAX Basics, Interactive Dashboards\), Tableau) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 458 Tm (\(Basics\)) Tj ET
+0.75 w 0.65 0.65 0.65 RG 48 447 m 547 447 l S 0 0 0 RG
+BT /F2 11 Tf 1 0 0 1 48 429 Tm (PROJECTS) Tj ET
+BT /F2 10 Tf 1 0 0 1 48 411 Tm (1. Retail Superstore Sales & Profit Dashboard \(Power BI, Excel, SQL\)) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 396 Tm (Cleaned 9,800+ rows of retail order data in Excel, ran SQL queries to find top-performing) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 381 Tm (categories, and created an interactive Power BI dashboard tracking regional profit margins.) Tj ET
+BT /F2 10 Tf 1 0 0 1 48 363 Tm (2. Student Placement & Salary Exploratory Analysis \(Python, Pandas, Matplotlib\)) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 348 Tm (Performed exploratory data analysis \(EDA\) on campus placement datasets to identify skill) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 333 Tm (correlations and visualize department-wise placement rates.) Tj ET
+0.75 w 0.65 0.65 0.65 RG 48 322 m 547 322 l S 0 0 0 RG
+BT /F2 11 Tf 1 0 0 1 48 304 Tm (INTERNSHIP / EXPERIENCE) Tj ET
+BT /F2 10 Tf 1 0 0 1 48 286 Tm (Data Analytics Virtual Intern - FinEdge Insights \(Oct 2025 - Nov 2025\)) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 271 Tm (- Built weekly Excel summary reports and cleaned missing/duplicate entries across sample KPI) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 256 Tm (sheets.) Tj ET
+0.75 w 0.65 0.65 0.65 RG 48 245 m 547 245 l S 0 0 0 RG
+BT /F2 11 Tf 1 0 0 1 48 227 Tm (CERTIFICATIONS) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 209 Tm (- Google Data Analytics Professional Certificate - Coursera \(2025\)) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 194 Tm (- SQL Intermediate Certificate - HackerRank \(2025\)) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000212 00000 n 
+0000000314 00000 n 
+0000000450 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3954
+%%EOF

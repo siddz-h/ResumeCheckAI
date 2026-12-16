@@ -1,0 +1,70 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3224 >>
+stream
+BT /F2 16 Tf 1 0 0 1 48 792 Tm (R DESHMUKH) Tj ET
+BT /F2 11 Tf 1 0 0 1 48 767 Tm (Fresher Python Developer | BCA Graduate) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 48 747 Tm (Email: r.deshmukh.py@example.com | Phone: +91 97118 33290 | Location: Noida, Uttar Pradesh) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 48 733 Tm (GitHub: github.com/rdeshmukh-py | LinkedIn: linkedin.com/in/rdeshmukh-python) Tj ET
+0.75 w 0.65 0.65 0.65 RG 48 723 m 547 723 l S 0 0 0 RG
+BT /F2 11 Tf 1 0 0 1 48 705 Tm (CAREER OBJECTIVE) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 687 Tm (Recent BCA graduate passionate about Python programming, backend web development with) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 672 Tm (Flask/Django, and task automation. Seeking a Junior Python Developer position to build clean) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 657 Tm (APIs, database-driven web apps, and automation scripts.) Tj ET
+0.75 w 0.65 0.65 0.65 RG 48 646 m 547 646 l S 0 0 0 RG
+BT /F2 11 Tf 1 0 0 1 48 628 Tm (EDUCATIONAL QUALIFICATIONS) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 610 Tm (- Bachelor of Computer Applications \(BCA\) - Amity University, Noida \(2022 - 2025\) | 81.5%) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 595 Tm (- Senior Secondary \(12th CBSE\) - Delhi Public School, Noida \(2022\) | 86%) Tj ET
+0.75 w 0.65 0.65 0.65 RG 48 584 m 547 584 l S 0 0 0 RG
+BT /F2 11 Tf 1 0 0 1 48 566 Tm (TECHNICAL SKILLS) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 548 Tm (- Programming: Python 3, Object-Oriented Python, SQL, HTML5, CSS3, Basic JavaScript) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 533 Tm (- Frameworks & Libraries: Flask, Django \(Basics\), Requests, BeautifulSoup, Pandas \(Basics\)) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 518 Tm (- Databases & Tools: SQLite, MySQL, Git, GitHub, VS Code, Linux CLI) Tj ET
+0.75 w 0.65 0.65 0.65 RG 48 507 m 547 507 l S 0 0 0 RG
+BT /F2 11 Tf 1 0 0 1 48 489 Tm (PROJECTS) Tj ET
+BT /F2 10 Tf 1 0 0 1 48 471 Tm (1. Personal Expense Tracker Web App \(Python, Flask, SQLite, HTML/CSS\)) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 456 Tm (Built a web app allowing users to log daily expenses, categorize spending, and view monthly) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 441 Tm (budget summaries stored in SQLite.) Tj ET
+BT /F2 10 Tf 1 0 0 1 48 423 Tm (2. Automated File Organizer & Report CLI Tool \(Python, os, shutil, csv\)) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 408 Tm (Created a Python automation script that categorizes downloaded files by extension and) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 393 Tm (generates a CSV summary log.) Tj ET
+0.75 w 0.65 0.65 0.65 RG 48 382 m 547 382 l S 0 0 0 RG
+BT /F2 11 Tf 1 0 0 1 48 364 Tm (INTERNSHIP EXPERIENCE) Tj ET
+BT /F2 10 Tf 1 0 0 1 48 346 Tm (Python Development Intern - TechSpark Automation Pvt. Ltd. \(Jun 2025 - Aug 2025\)) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 331 Tm (- Wrote Python utility scripts to parse CSV logs and validate customer contact records.) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 316 Tm (- Assisted senior developers in testing Flask REST routes and fixing minor database bugs.) Tj ET
+0.75 w 0.65 0.65 0.65 RG 48 305 m 547 305 l S 0 0 0 RG
+BT /F2 11 Tf 1 0 0 1 48 287 Tm (CERTIFICATIONS) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 269 Tm (- Python for Everybody Specialization - University of Michigan \(Coursera, 2024\)) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 254 Tm (- SQL for Data Science and Backend - Udemy \(2025\)) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000212 00000 n 
+0000000314 00000 n 
+0000000450 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3726
+%%EOF
