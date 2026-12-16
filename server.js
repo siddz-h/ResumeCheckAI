@@ -12,9 +12,12 @@ const __dirname = path.dirname(__filename);
 const app = express();
 const PORT = Number(process.env.PORT) || 3000;
 
-// Ensure all 5 sample PDF resumes exist in assets/sample-resumes/
+// Ensure all 5 sample PDF resumes exist in assets/sample-resumes/ (skip on read-only Vercel runtime)
 const sampleDir = path.join(__dirname, 'assets', 'sample-resumes');
-if (!fs.existsSync(sampleDir) || fs.readdirSync(sampleDir).filter((f) => f.endsWith('.pdf')).length < 5) {
+if (
+  !process.env.VERCEL &&
+  (!fs.existsSync(sampleDir) || fs.readdirSync(sampleDir).filter((f) => f.endsWith('.pdf')).length < 5)
+) {
   generateAllSampleResumes();
 }
 
@@ -329,6 +332,10 @@ app.post('/api/analyze', async (req, res) => {
   }
 });
 
-app.listen(PORT, '0.0.0.0', () => {
-  console.log(`ResumeCheck AI server running at http://0.0.0.0:${PORT}`);
-});
+if (!process.env.VERCEL) {
+  app.listen(PORT, '0.0.0.0', () => {
+    console.log(`ResumeCheck AI server running at http://0.0.0.0:${PORT}`);
+  });
+}
+
+export default app;
