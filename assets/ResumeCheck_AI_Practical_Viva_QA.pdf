@@ -1,0 +1,193 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 5779 >>
+stream
+BT 0.45 0.47 0.52 rg /F1 8 Tf 1 0 0 1 44 816 Tm (ResumeCheck AI - BCA Practical & Viva Exam Guide \(Hinglish\)) Tj ET
+0.5 w 0.85 0.87 0.90 RG 44 809 m 551 809 l S
+BT 0.78 0.25 0.05 rg /F2 15 Tf 1 0 0 1 44 788 Tm (RESUMECHECK AI - PRACTICAL & VIVA EXAM GUIDE) Tj ET
+BT 0.32 0.35 0.40 rg /F2 10 Tf 1 0 0 1 44 765 Tm (BCA Final Year Project | Basic Project Facts + Short Q&A in Simple Hinglish) Tj ET
+0.75 w 0.72 0.74 0.78 RG 44 747 m 551 747 l S 0 0 0 RG
+BT 0.10 0.24 0.48 rg /F2 11.5 Tf 1 0 0 1 44 735 Tm (PART 1: PROJECT KE BASIC CHEEZEIN \(JO AAPKO PAKKA PATA HONI CHAHIYE\)) Tj ET
+BT 0.08 0.09 0.11 rg /F2 10 Tf 1 0 0 1 44 714 Tm (1. Project Name & Purpose:) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.6 Tf 1 0 0 1 54 699 Tm (ResumeCheck AI - Ek web application jo BCA/CS students aur freshers ka resume Target Job) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.6 Tf 1 0 0 1 54 685 Tm (Description \(JD\) ke sath match karke ATS Compatibility Score \(out of 100\), missing skills,) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.6 Tf 1 0 0 1 54 671 Tm (strengths, weaknesses aur improvement tips deta hai.) Tj ET
+BT 0.08 0.09 0.11 rg /F2 10 Tf 1 0 0 1 44 652 Tm (2. Technology Stack \(Kaun-kaun si tech use hui hai\):) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 637 Tm (- Frontend: Pure HTML5, CSS3, Vanilla JavaScript \(koi heavy framework jaise React/Angular use nahi) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 624 Tm (kiya\).) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 610 Tm (- PDF Reading & Preview: PDF.js \(v3.11.174 CDN\) browser me hi PDF text extract aur preview karne ke) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 597 Tm (liye.) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 583 Tm (- Backend: Node.js + Express.js \(server.js\) jo files serve karta hai aur /api/analyze endpoint) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 570 Tm (chalata hai.) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 556 Tm (- AI Model: Google Gemini API \(@google/genai SDK, model: gemini-3.5-flash-lite\).) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 542 Tm (- Database: Koi database nahi hai \(Zero-Storage Privacy model - resume sirf RAM me process hota) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 529 Tm (hai\).) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 515 Tm (- Deployment: GitHub + Vercel \(vercel.json aur api/index.js serverless handler ke through\).) Tj ET
+BT 0.08 0.09 0.11 rg /F2 10 Tf 1 0 0 1 44 497 Tm (3. ATS Score Formula \(Total = 100 Marks Rubric\):) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 482 Tm (- Skills Match: 40 marks | Projects & Experience: 25 marks | Education: 15 marks | Keywords: 20) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 469 Tm (marks.) Tj ET
+BT 0.08 0.09 0.11 rg /F2 10 Tf 1 0 0 1 44 451 Tm (4. App Ke 3 Main Steps \(Working Flow\):) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 436 Tm (- Step 1 \(Resume Input\): 5 Sample Resumes \(S Patil, V Mali, R Deshmukh, P Kulkarni, A Jadhav\),) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 423 Tm (Custom PDF Upload \(max 5 MB\), ya Manual Form bharo.) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 409 Tm (- Step 2 \(Job Description\): 15 ready-made Job Presets \(Google, Amazon AWS, Infosys, TCS, Microsoft,) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 396 Tm (Flipkart, etc.\) me se choose karo ya apna JD paste karo.) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 382 Tm (- Step 3 \(Results & Report\): Turant Offline Rule-Based score aata hai, phir background me Gemini AI) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 369 Tm (result refine karta hai. User result ko PDF Report ke roop me download kar sakta hai.) Tj ET
+BT 0.08 0.09 0.11 rg /F2 10 Tf 1 0 0 1 44 351 Tm (5. Extra Smart Features:) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 336 Tm (- Hybrid Mode \(Offline + AI\): Internet ya API down ho tab bhi Offline Rule-Based engine score de) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 323 Tm (deta hai.) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 309 Tm (- 5 Click-to-Cycle Themes: Sunset Orange, Royal Cobalt, Emerald Teal, Royal Plum, Cyber Neon) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 296 Tm (\(localStorage me save hoti hai\).) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 282 Tm (- Custom PDF Report Generator: Bina kisi extra library ke pure JS me A4 analysis report PDF banata) Tj ET
+BT 0.08 0.09 0.11 rg /F1 9.5 Tf 1 0 0 1 54 269 Tm (hai.) Tj ET
+0.75 w 0.72 0.74 0.78 RG 44 252 m 551 252 l S 0 0 0 RG
+BT 0.10 0.24 0.48 rg /F2 11.5 Tf 1 0 0 1 44 240 Tm (PART 2: PRACTICAL / VIVA EXAM QUESTIONS & ANSWERS \(HINGLISH\)) Tj ET
+BT 0.78 0.25 0.05 rg /F2 10.5 Tf 1 0 0 1 44 218 Tm (SECTION A: PROJECT INTRODUCTION & OBJECTIVE) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 199 Tm (Q1. Apne project ka title aur main objective kya hai?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 182 Tm (Ans: Mere project ka naam "ResumeCheck AI" hai. Iska objective freshers aur students ki help) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 168 Tm (karna hai taaki wo job apply karne se pehle check kar sakein ki unka resume job description se) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 154 Tm (kitna match karta hai aur kya improve karna hai.) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 132 Tm (Q2. ATS \(Applicant Tracking System\) kya hota hai?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 115 Tm (Ans: ATS ek software hota hai jo companies use karti hain resumes ko filter aur rank karne ke) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 101 Tm (liye. Jo resume job description ke skills aur keywords se match karta hai, ATS usko shortlist) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 87 Tm (karta hai.) Tj ET
+BT 0.45 0.47 0.52 rg /F1 8.5 Tf 1 0 0 1 496 28 Tm (Page 1 of 3) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 5643 >>
+stream
+BT 0.45 0.47 0.52 rg /F1 8 Tf 1 0 0 1 44 816 Tm (ResumeCheck AI - BCA Practical & Viva Exam Guide \(Hinglish\)) Tj ET
+0.5 w 0.85 0.87 0.90 RG 44 809 m 551 809 l S
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 788 Tm (Q3. Aapka project students ke liye kaise useful hai?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 771 Tm (Ans: Freshers ko aksar pata nahi hota ki resume me kaun se skills ya keywords missing hain.) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 757 Tm (Hamara app 100 me se score dikhata hai, missing skills batata hai, aur improvement tips deta hai) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 743 Tm (jisse selection chances badhte hain.) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 721 Tm (Q4. Kya ye score 100% real company ATS jaisa hota hai?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 704 Tm (Ans: Nahi, ye ek estimated compatibility score hai jo sirf educational guidance ke liye hai,) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 690 Tm (kyunki har company ka apna private ATS algorithm alag hota hai. Ye disclaimer humne UI par bhi) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 676 Tm (dikhaya hai.) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 654 Tm (Q5. Aapke app ko use karne ka flow \(steps\) kya hai?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 637 Tm (Ans: Simple 3 steps hain: Step 1 me resume select/upload karo ya form bharo; Step 2 me job) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 623 Tm (description select ya paste karo; Step 3 me "Analyse Resume" par click karke score aur PDF report) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 609 Tm (dekho.) Tj ET
+BT 0.78 0.25 0.05 rg /F2 10.5 Tf 1 0 0 1 44 587 Tm (SECTION B: FRONTEND & PDF HANDLING) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 568 Tm (Q6. Frontend banane ke liye kaun si technologies use ki hain aur React kyun nahi use kiya?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 551 Tm (Ans: Humne pure HTML5, CSS3 aur Vanilla JavaScript use kiya hai. Isse app fast, lightweight aur) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 537 Tm (easy to understand banta hai bina kisi extra build complexity ke.) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 515 Tm (Q7. User jo PDF upload karta hai, usme se text kaise nikalte ho?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 498 Tm (Ans: Humne client-side par "PDF.js" library use ki hai. Jab user PDF upload karta hai, PDF.js) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 484 Tm (browser me hi uske har page se text read kar leta hai aur canvas par preview bhi dikha deta hai.) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 462 Tm (Q8. Agar user koi scanned image wala PDF upload kare toh kya hoga?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 445 Tm (Ans: Scanned image PDF me selectable text nahi hota. Hamara code check karta hai ki extracted) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 431 Tm (text kam se kam 30 characters ka ho; agar text empty ho toh app clear error dikhata hai ki) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 417 Tm (text-based PDF upload karein.) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 395 Tm (Q9. Agar kisi student ke paas ready PDF nahi hai toh wo app kaise test karega?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 378 Tm (Ans: Uske liye 2 options hain: pehla, humne 5 built-in sample resumes diye hain \(S Patil, V Mali,) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 364 Tm (R Deshmukh, P Kulkarni, A Jadhav\); dusra, "Enter Resume Details \(Form\)" tab me apni details) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 350 Tm (bharke test kar sakte hain.) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 328 Tm (Q10. Header me Theme button kaise kaam karta hai?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 311 Tm (Ans: Button par click karne par CSS variables \(data-color attribute\) ke through 5 themes cycle) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 297 Tm (hoti hain \(Sunset Orange, Royal Cobalt, Emerald Teal, Royal Plum, Cyber Neon\) aur user ki choice) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 283 Tm (browser ke localStorage me save rehti hai.) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 261 Tm (Q11. "Download Analysis Report \(PDF\)" feature kaise kaam karta hai?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 244 Tm (Ans: Iske liye humne pure JavaScript me apna custom PDF generator likha hai jo score, breakdown,) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 230 Tm (matching/missing skills aur suggestions ko ek A4 PDF Blob me convert karke download kar deta hai.) Tj ET
+BT 0.78 0.25 0.05 rg /F2 10.5 Tf 1 0 0 1 44 208 Tm (SECTION C: BACKEND, GEMINI AI & SCORING LOGIC) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 189 Tm (Q12. Backend me kya use kiya hai aur server.js ka kya kaam hai?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 172 Tm (Ans: Backend me Node.js aur Express.js \(server.js\) use kiya hai. Ye frontend files \(HTML/CSS/JS\)) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 158 Tm (aur sample PDFs serve karta hai aur /api/analyze route par Gemini AI ko request bhejta hai.) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 136 Tm (Q13. Gemini API key ko frontend JavaScript me kyun nahi rakha?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 119 Tm (Ans: Agar API key frontend me rakhein toh koi bhi browser Inspect / DevTools se key chura sakta) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 105 Tm (hai. Isliye key ko server par .env \(process.env.GEMINI_API_KEY\) me safely rakha gaya hai.) Tj ET
+BT 0.45 0.47 0.52 rg /F1 8.5 Tf 1 0 0 1 496 28 Tm (Page 2 of 3) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 5635 >>
+stream
+BT 0.45 0.47 0.52 rg /F1 8 Tf 1 0 0 1 44 816 Tm (ResumeCheck AI - BCA Practical & Viva Exam Guide \(Hinglish\)) Tj ET
+0.5 w 0.85 0.87 0.90 RG 44 809 m 551 809 l S
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 788 Tm (Q14. Kaun sa AI model aur SDK use kiya gaya hai?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 771 Tm (Ans: Humne official "@google/genai" TypeScript/Node SDK aur fast "gemini-3.5-flash-lite" model) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 757 Tm (use kiya hai, jo structured JSON format me output deta hai.) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 735 Tm (Q15. ATS Score 100 me se kaise calculate hota hai?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 718 Tm (Ans: Fix rubric hai: Skills Match \(40 marks\) + Projects & Experience \(25 marks\) + Education) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 704 Tm (Relevance \(15 marks\) + Keywords Match \(20 marks\). In chaaron ka sum hi final ATS score hota hai.) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 682 Tm (Q16. Agar internet slow ho ya Gemini API fail ho jaye toh kya hoga?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 665 Tm (Ans: Hamara app crash nahi hota. Pehle hi browser me Offline Rule-Based Analyzer turant basic) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 651 Tm (score aur skill match dikha deta hai; agar AI fail ho toh wahi offline result screen par bana) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 637 Tm (rehta hai.) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 615 Tm (Q17. AI galat format ya fake skills na add kare, iske liye kya kiya hai?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 598 Tm (Ans: System instruction me strict rule diya hai ki sirf resume me likhe facts use karein, plus) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 584 Tm (response_format me JSON Schema lagaya hai aur server.js me validateAnalysisResult\(\) function har) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 570 Tm (field check karta hai.) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 548 Tm (Q18. API call ka endpoint, method aur data format kya hai?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 531 Tm (Ans: Endpoint "/api/analyze" hai, HTTP method "POST" hai, aur JSON body me "resumeText" aur) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 517 Tm ("jobDescription" bheja jata hai. Response bhi structured JSON me aata hai.) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 495 Tm (Q19. Server par input validation aur error handling kaise ki hai?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 478 Tm (Ans: Server check karta hai ki resumeText empty ya 30 chars se kam na ho aur jobDescription khali) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 464 Tm (na ho \(400 error\). Network error par 503 aur server/AI error par clear JSON error message return) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 450 Tm (hota hai.) Tj ET
+BT 0.78 0.25 0.05 rg /F2 10.5 Tf 1 0 0 1 44 428 Tm (SECTION D: DATABASE, PRIVACY, DEPLOYMENT & FUTURE SCOPE) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 409 Tm (Q20. Is project me kaun sa database use kiya hai?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 392 Tm (Ans: Koi database use nahi kiya hai. Ye stateless application hai jisme user ka resume data sirf) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 378 Tm (temporary memory \(RAM\) me process hota hai aur analysis ke baad delete ho jata hai.) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 356 Tm (Q21. Privacy aur security ke liye kya steps liye gaye hain?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 339 Tm (Ans: 1\) Resumes database ya disk par save nahi hote. 2\) PDF text client-side par extract hota hai) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 325 Tm (\(poori file server par upload nahi hoti\). 3\) Sirf public files serve hoti hain, .env aur) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 311 Tm (server.js hidden rehte hain.) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 289 Tm (Q22. 5 sample resume PDFs kaise banaye gaye hain?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 272 Tm (Ans: generate-samples.js script likhi hai jo pure Node.js Buffer se valid PDF 1.4 files \(A4 size\)) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 258 Tm (generate karke assets/sample-resumes/ folder me save karti hai.) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 236 Tm (Q23. Vercel par deploy karne ke liye project me kya setup hai?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 219 Tm (Ans: vercel.json file static files ko dist/ folder me build karti hai aur /api/* requests ko) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 205 Tm (api/index.js serverless function ke through Express server.js par route karti hai.) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 183 Tm (Q24. Is project ki limitations kya hain?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 166 Tm (Ans: 1\) Scanned image PDFs \(OCR\) support nahi karta. 2\) DOCX/Word files abhi supported nahi hain) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 152 Tm (\(sirf PDF aur Form input\). 3\) Score ek AI/rule-based estimate hai, official ATS guarantee nahi.) Tj ET
+BT 0.10 0.24 0.48 rg /F2 10.5 Tf 1 0 0 1 44 130 Tm (Q25. Future me is project me kya improvements kar sakte hain?) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 113 Tm (Ans: Future me OCR support \(scanned PDFs ke liye\), DOCX file upload, user login history \(database) Tj ET
+BT 0.12 0.13 0.16 rg /F1 9.8 Tf 1 0 0 1 54 99 Tm (ke sath\), aur AI se auto-improved resume rewrite feature add kar sakte hain.) Tj ET
+BT 0.45 0.47 0.52 rg /F1 8.5 Tf 1 0 0 1 496 28 Tm (Page 3 of 3) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000000462 00000 n 
+0000006293 00000 n 
+0000006429 00000 n 
+0000012124 00000 n 
+0000012261 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+17949
+%%EOF
